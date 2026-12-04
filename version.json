@@ -1,4 +1,13 @@
 {
-  "version": "0.1.0",
-  "notes": "Первая версия"
+  "version": "0.2.0",
+  "notes": [
+    "Фоновый режим: очистка оперативки работает и при закрытом окне, Optima остаётся в трее",
+    "Запуск вместе с Windows",
+    "Обновления прямо в программе: кнопка «Обновить сейчас»",
+    "Фильтр по дискам C: и D: в «Программах», «Играх» и «Больших файлах»",
+    "Значок папки открывает корневую папку игры, исправлено окно «Удалить»"
+  ],
+  "installer": "https://github.com/aloha037/optima-updates/releases/download/v0.2.0/Optima_0.2.0_x64-setup.exe",
+  "sha256": "e14a2b4a92dc340a9f6d132be88a2179fc87ae75444af4c0a482a68a568e92e6",
+  "url": "https://github.com/aloha037/optima-updates/releases/latest"
 }
